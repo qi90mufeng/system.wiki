@@ -81,3 +81,21 @@ PS Old Generation
    66.01734272917808% used
 ```
 
+```
+[root@localhost ~]# jmap -histo 17056
+
+ num     #instances         #bytes  class name
+----------------------------------------------
+   1:         97950      158791624  [B
+   2:         79799      111157912  [I
+   3:        851858       73968040  [C
+   4:        584568       18706176  java.util.HashMap$Node
+   5:        769986       18479664  java.lang.String
+   6:          7168       16415328  [F
+   7:        202376       12112680  [Ljava.lang.Object;
+   8:         94899        9075800  [Ljava.util.HashMap$Node;
+   9:         99321        4767408  java.util.HashMap
+  10:         53473        4705624  java.lang.reflect.Method
+  ....
+Total       4829796      473354584
+```
