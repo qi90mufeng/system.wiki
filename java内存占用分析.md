@@ -33,7 +33,9 @@ root     21415  7.9  7.9 2714552 633284 ?      Ssl  16:00   1:53 java -Xms1024m 
 mongod    1178  0.9 14.7 3311956 1176612 ?     SLl   2018 2536:19 /usr/bin/mongod -f /etc/mongod.conf
 ```
 
-> 打印jvm heap的情况
+
+
+ 打印jvm heap的情况
 ```
 [root@localhost  ~]# jmap -heap 17056
 Attaching to process ID 17056, please wait...
