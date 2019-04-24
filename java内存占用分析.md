@@ -1,4 +1,4 @@
-```linux
+```
 [root@localhost ~]# free
               total        used        free      shared  buff/cache   available
 Mem:        7975212     6635520      289632       16720     1050060      957540
@@ -7,7 +7,7 @@ Swap:       8257532     3590836     4666696
 
 
 
-```linux
+```
 [root@localhost ~]# top
 top - 16:24:35 up 191 days,  7:14,  4 users,  load average: 0.15, 0.15, 0.20
 Tasks: 180 total,   1 running, 176 sleeping,   1 stopped,   2 zombie
@@ -33,5 +33,51 @@ root     21415  7.9  7.9 2714552 633284 ?      Ssl  16:00   1:53 java -Xms1024m 
 mongod    1178  0.9 14.7 3311956 1176612 ?     SLl   2018 2536:19 /usr/bin/mongod -f /etc/mongod.conf
 ```
 
+```
+[root@localhost  ~]# jmap -heap 17056
+Attaching to process ID 17056, please wait...
+Debugger attached successfully.
+Server compiler detected.
+JVM version is 25.144-b01
 
+using thread-local object allocation.
+Parallel GC with 4 thread(s)
+
+Heap Configuration:
+   MinHeapFreeRatio         = 0
+   MaxHeapFreeRatio         = 100
+   MaxHeapSize              = 1073741824 (1024.0MB)
+   NewSize                  = 89128960 (85.0MB)
+   MaxNewSize               = 357564416 (341.0MB)
+   OldSize                  = 179306496 (171.0MB)
+   NewRatio                 = 2
+   SurvivorRatio            = 8
+   MetaspaceSize            = 21807104 (20.796875MB)
+   CompressedClassSpaceSize = 1073741824 (1024.0MB)
+   MaxMetaspaceSize         = 17592186044415 MB
+   G1HeapRegionSize         = 0 (0.0MB)
+
+Heap Usage:
+PS Young Generation
+Eden Space:
+   capacity = 84934656 (81.0MB)
+   used     = 79655376 (75.96528625488281MB)
+   free     = 5279280 (5.0347137451171875MB)
+   93.78430401837385% used
+From Space:
+   capacity = 2097152 (2.0MB)
+   used     = 1552272 (1.4803619384765625MB)
+   free     = 544880 (0.5196380615234375MB)
+   74.01809692382812% used
+To Space:
+   capacity = 2097152 (2.0MB)
+   used     = 0 (0.0MB)
+   free     = 2097152 (2.0MB)
+   0.0% used
+PS Old Generation
+   capacity = 179306496 (171.0MB)
+   used     = 118373384 (112.88965606689453MB)
+   free     = 60933112 (58.11034393310547MB)
+   66.01734272917808% used
+```
 
