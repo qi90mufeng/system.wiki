@@ -1,4 +1,4 @@
-[root@localhost ~]# free
+```linux [root@localhost ~]# free
               total        used        free      shared  buff/cache   available
 Mem:        7975212     6635520      289632       16720     1050060      957540
 Swap:       8257532     3590836     4666696
